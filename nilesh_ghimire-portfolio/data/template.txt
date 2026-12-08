@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="@@htmllang@@" data-alt="@@altpath@@" data-root="@@root@@">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>@@title@@</title>
+<meta name="description" content="@@desc@@">
+@@seo@@<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<link rel="stylesheet" href="@@root@@assets/css/style.min.css">
+<style>@@css@@</style>
+</head>
+<body>
+@@APP_START@@<header><div class="wrap"><a class="logo" href="#top">@@name@@</a><div class="hr"><nav id="mainNav" aria-label="Main"><a href="#about">@@t_n_about@@</a><a href="#work">@@t_n_work@@</a><a href="#projects">@@t_n_projects@@</a><a href="#services">@@t_n_services@@</a><a href="#experience">@@t_n_experience@@</a><a href="#blog">@@t_n_blog@@</a><a href="#cv">@@t_n_cv@@</a><a href="#news">@@t_n_news@@</a><a href="#play">@@t_n_play@@</a><a class="cta" href="#contact">@@t_n_contact@@</a></nav><button class="lang" id="langBtn" type="button" aria-label="@@t_lang_aria@@"><span class="l-long">@@t_lang_label@@</span><span class="l-short">@@t_lang_short@@</span></button><div class="uwrap"><button class="user" id="userBtn" type="button" aria-expanded="false" aria-controls="userMenu" aria-label="@@t_user_title@@"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><img class="uflag" id="uFlag" alt="" width="20" height="15" hidden><span id="uTime">--:--</span></button><div class="umenu" id="userMenu" hidden><div class="um-h"><img id="umFlag" alt="" width="28" height="21" hidden><b id="umPlace">@@t_u_locating@@</b></div><div class="um-r"><span>@@t_u_country@@</span><b id="umCountry">—</b></div><div class="um-r"><span>@@t_u_tz@@</span><b id="umTz">—</b></div><div class="um-clock" id="umClock"></div><button class="btn" id="umLoc" type="button">@@t_u_precise@@</button><p class="um-msg" id="umMsg" role="status"></p></div></div><button class="theme" id="theme" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg></button><button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">@@t_menu@@</button></div></div></header><div class="progress" id="prog"></div>
+
+<main id="top">
+<div class="wrap welcome" id="welcome"><div class="wl"><span class="wi" id="wIcon" aria-hidden="true"></span><div><div class="wg" id="wGreet">@@t_g_morning@@</div><div class="wd" id="wDate"></div></div></div><a class="wx" id="wx" href="https://www.accuweather.com/" target="_blank" rel="noopener" title="@@t_wx_title@@"><span class="wxi" id="wxIcon" aria-hidden="true"></span><span class="wxt"><b id="wxTemp">--°C</b><small id="wxCond">@@t_wx_loading@@</small></span><span class="wxp" id="wxPlace"></span></a></div>
+<div class="wrap hero">
+<div>
+<div class="herotop"><div class="flagwrap" id="flagWrap"><a class="flag" id="npFlag" href="https://ntb.gov.np/" target="_blank" rel="noopener" aria-label="@@t_flag_aria@@"><svg class="fsrc" viewBox="-8 -4 116 134" role="img" aria-hidden="true"><rect x="-6" y="-4" width="3" height="134" rx="1.5" fill="#8a8f99"/><path d="M0 0L70 56L24 56L100 122L0 122Z" fill="#DC143C" stroke="#003893" stroke-width="4" stroke-linejoin="miter"/><circle cx="22" cy="40" r="9" fill="#fff"/><circle cx="22" cy="36" r="8.3" fill="#DC143C"/><polygon points="21.0,24.0 21.9,26.8 24.5,25.5 23.2,28.1 26.0,29.0 23.2,29.9 24.5,32.5 21.9,31.2 21.0,34.0 20.1,31.2 17.5,32.5 18.8,29.9 16.0,29.0 18.8,28.1 17.5,25.5 20.1,26.8" fill="#fff"/><polygon points="30.0,79.0 32.3,85.3 37.5,81.0 36.4,87.6 43.0,86.5 38.7,91.7 45.0,94.0 38.7,96.3 43.0,101.5 36.4,100.4 37.5,107.0 32.3,102.7 30.0,109.0 27.7,102.7 22.5,107.0 23.6,100.4 17.0,101.5 21.3,96.3 15.0,94.0 21.3,91.7 17.0,86.5 23.6,87.6 22.5,81.0 27.7,85.3" fill="#fff"/><circle cx="30" cy="94" r="7" fill="#fff"/></svg></a><div class="pride" id="pride" hidden><svg class="scene" viewBox="0 0 320 180" aria-hidden="true"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7db8f5"/><stop offset="1" stop-color="#fbe9d0"/></linearGradient><radialGradient id="halo"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient></defs><rect width="320" height="180" fill="url(#sky)"/><circle cx="250" cy="42" r="16" fill="#fff6d6" opacity=".9"/><path d="M0 138L46 98L78 120L118 82L158 126L200 92L250 122L320 86V180H0Z" fill="#b6c4dc"/><path d="M70 152L150 58L170 28L190 60L206 50L282 152Z" fill="#6d84a8"/><path d="M170 28L190 60L206 50L282 152L206 152Z" fill="#566c90" opacity=".65"/><path d="M170 28L150 58L160 54L169 66L179 56L190 60Z" fill="#fff"/><path d="M206 50L196 66L203 62L212 74L218 62Z" fill="#fff" opacity=".9"/><path d="M0 158Q80 138 165 156T320 148V180H0Z" fill="#3f7d58"/><path d="M0 170Q100 154 190 168T320 164V180H0Z" fill="#2f6a49"/><path d="M8 22Q82 56 160 20" fill="none" stroke="#7a6a58" stroke-width="1"/><rect x="24" y="31" width="11" height="8" fill="#2a6fdb" transform="rotate(14 24 31)"/><rect x="46" y="38" width="11" height="8" fill="#ffffff" transform="rotate(8 46 38)"/><rect x="68" y="42" width="11" height="8" fill="#e0312f" transform="rotate(0 68 42)"/><rect x="90" y="40" width="11" height="8" fill="#2e9b57" transform="rotate(-8 90 40)"/><rect x="112" y="34" width="11" height="8" fill="#f2c230" transform="rotate(-14 112 34)"/><circle cx="92" cy="106" r="34" fill="url(#halo)"/><circle cx="92" cy="106" r="24" fill="none" stroke="#f2b134" stroke-width="2" opacity=".85"/><ellipse cx="92" cy="160" rx="34" ry="8" fill="#f4a6c0"/><path d="M62 160Q70 150 78 158Q85 148 92 157Q99 148 106 158Q114 150 122 160Z" fill="#f9c6d8"/><ellipse cx="92" cy="148" rx="26" ry="9" fill="#f2b134"/><path d="M72 148Q73 122 92 118Q111 122 112 148Z" fill="#f2b134"/><path d="M80 138Q92 144 104 138" fill="none" stroke="#c98a14" stroke-width="2" stroke-linecap="round"/><circle cx="92" cy="108" r="10" fill="#f2b134"/><circle cx="92" cy="97" r="3.4" fill="#f2b134"/><path d="M88 108q4 2 8 0" fill="none" stroke="#9b6a0c" stroke-width="1.3" stroke-linecap="round"/></svg><div class="pb"><b>@@t_flag_title@@</b><p>@@t_flag_text@@</p><span>@@t_flag_hint@@</span></div></div></div>
+@@status@@</div>
+
+<h1>@@name@@</h1>
+<p class="altname" lang="@@altlang@@">@@altname@@</p>
+<p class="lead">@@lead@@</p>
+<div class="typed">@@t_specialising@@<b id="typed">@@typed0@@</b><span class="caret"></span></div>
+<div class="btns"><a class="btn primary" href="#work">@@t_see_work@@</a><a class="btn" href="#contact">@@t_get_touch@@</a></div>
+</div>
+<div class="photo-wrap" data-show="1">@@orbits@@<img class="photo main" alt="Portrait of @@name@@ (@@altname@@)" src="@@photoMain@@"><img class="photo alt" alt="@@name@@, second portrait" src="@@photoAlt@@"><span class="sheen" aria-hidden="true"></span><span class="ptag"><i class="sphere"></i><span id="pname">@@t_p_earth@@</span></span></div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="track">@@marquee@@</div></div>
+
+<section id="about"><div class="wrap">
+<h2>@@h_about@@</h2>
+<p class="sub" style="font-size:1.25rem;color:var(--ink);max-width:62ch">@@about@@</p>
+@@stats@@
+<div class="term" id="term"><div class="tbar"><i></i><i></i><i></i><span>@@termTitle@@</span></div><pre id="tout">@@terminal@@</pre></div></div></section>
+
+<section id="work" style="padding-top:24px"><div class="wrap">
+<h2>@@h_work@@</h2>
+<p class="sub">@@s_work@@</p>
+<div class="work">
+@@work@@
+</div></div></section>
+
+<section id="projects" style="padding-top:24px"><div class="wrap">
+<h2>@@h_projects@@</h2>
+<p class="sub">@@s_projects@@</p>
+<div class="posts">
+@@projects@@
+</div></div></section>
+
+<section id="services" style="padding-top:24px"><div class="wrap">
+<h2>@@h_services@@</h2>
+<p class="sub">@@s_services@@</p>
+<div class="svc">
+@@services@@
+</div></div></section>
+
+<section id="experience" style="padding-top:24px"><div class="wrap more">
+<h2>@@h_experience@@</h2>
+<p class="sub">@@s_experience@@</p>
+@@experience@@
+</div></section>
+
+<section style="padding-top:24px"><div class="wrap cols">
+<div><h3>@@t_edu@@</h3>@@education@@</div>
+<div><h3>@@t_skills@@</h3>@@skills@@</div>
+<div><h3>@@t_strengths@@</h3>@@strengths@@</div>
+<div><h3>@@t_languages@@</h3>@@languages@@</div>
+</div></section>
+
+<section id="blog" style="padding-top:24px"><div class="wrap">
+<h2>@@h_blog@@</h2>
+<p class="sub">@@s_blog@@</p>
+<div class="filters chips" role="group" aria-label="@@t_filter_aria@@">@@blogfilters@@</div>
+<div class="posts">
+@@blog@@
+</div>
+<dialog id="reader" aria-label="@@t_article_aria@@"><div class="rtop"><span id="rmeta"></span><button type="button" id="rclose" class="btn" style="min-height:40px">@@t_close@@</button></div><div id="rbody"></div></dialog>
+</div></section>
+
+<section id="cv" style="padding-top:24px"><div class="wrap"><div class="cv">
+<div><h2>@@h_cv@@</h2><p>@@s_cv@@</p></div>
+<div class="btns"><button class="btn primary" id="printBtn">@@t_save_cv@@</button></div>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap grid">
+<div>
+<h2>@@h_contact@@</h2>
+<p class="sub">@@s_contact@@</p>
+@@mail@@
+@@contactbtns@@@@social@@
+<p style="color:var(--mute);margin-top:28px">@@location@@</p>
+</div>
+<div class="fcard">
+<h3>@@t_leave_msg@@</h3>
+<p class="sub" style="margin:4px 0 0;font-size:15px">@@t_all_required@@</p>
+<form id="cform" novalidate autocomplete="on">
+<div class="hp" aria-hidden="true"><label>@@t_hp@@<input type="text" id="website" tabindex="-1" autocomplete="off"></label></div>
+<div class="field" id="f-name"><label for="name">@@t_your_name@@</label><input id="name" name="name" type="text" autocomplete="name" maxlength="80"><div class="msg" aria-live="polite"></div></div>
+<div class="field" id="f-email"><label for="email">@@t_your_email@@</label><input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="254" placeholder="you@example.com"><div class="msg" aria-live="polite"></div></div>
+<div class="field" id="f-topic"><label for="topic">@@t_topic@@</label><select id="topic"><option>@@t_topic1@@</option><option>@@t_topic2@@</option><option>@@t_topic3@@</option><option>@@t_topic4@@</option><option>@@t_topic5@@</option></select></div>
+<div class="field" id="f-msg"><label for="msg">@@t_message@@</label><textarea id="msg" rows="5" maxlength="1000"></textarea><div class="msg" aria-live="polite"></div></div>
+<div class="fbtns"><button class="btn primary" type="submit" id="sendMail">@@t_send_mail@@</button><button class="btn" type="button" id="sendWa">@@t_send_wa@@</button></div>
+<div class="otp" id="otp" hidden><label for="otpIn" style="font-weight:600">@@t_verify_code@@</label><input id="otpIn" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="@@t_otp_ph@@"><div class="msg" id="otpMsg" aria-live="polite"></div><div class="fbtns" style="margin-top:12px"><button class="btn primary" type="button" id="otpGo">@@t_verify_go@@</button><button class="btn" type="button" id="otpRe">@@t_resend@@</button></div></div>
+<div class="fok" id="fok" role="status"><b>@@t_msg_ready@@</b> <span id="fokText">@@t_fok_default@@</span><div class="fbtns" style="margin-top:12px"><button class="btn" type="button" id="copyMsg" style="min-height:40px">@@t_copy_msg@@</button></div></div>
+</form></div>
+</div></section>
+<section id="news" style="padding-top:24px"><div class="wrap">
+<h2>@@h_news@@</h2><p class="sub">@@s_news@@</p>
+<div class="news-meta"><span>@@t_news_source@@: <a href="@@newsurl@@" target="_blank" rel="noopener">@@newssrc@@</a></span><span id="newsUpd">@@newsupd@@</span></div>
+<div class="news" id="newsList">@@news@@</div>
+<a class="btn" href="@@newsurl@@" target="_blank" rel="noopener" style="margin-top:18px">@@t_news_more@@</a>
+</div></section>
+<section id="play" class="play"><div class="wrap">
+<h2>@@h_play@@</h2>
+<p class="sub">@@s_play@@</p>
+<div class="gtabs" role="tablist" aria-label="@@t_games_aria@@"><button type="button" role="tab" class="on" aria-selected="true" data-g="chess">@@t_tab_chess@@</button><button type="button" role="tab" aria-selected="false" data-g="g2048">@@t_tab_2048@@</button><button type="button" role="tab" aria-selected="false" data-g="memory">@@t_tab_memory@@</button><button type="button" role="tab" aria-selected="false" data-g="hanoi">@@t_tab_hanoi@@</button></div>
+<div class="gcard">
+<div class="gpanel" id="g-chess">
+<div class="chess"><div class="board" id="board" aria-label="@@t_board_aria@@"></div>
+<div class="gside"><h3>@@t_chess_h@@</h3><div class="gstat" id="cstat" role="status">@@t_s_your_move@@</div>
+<div class="grow"><label>@@t_level@@ <select id="clvl"><option value="1">@@t_easy@@</option><option value="2" selected>@@t_medium@@</option><option value="3">@@t_hard@@</option></select></label><label>@@t_play_as@@ <select id="cside"><option value="w">@@t_white@@</option><option value="b">@@t_black@@</option></select></label></div>
+<div class="grow"><button class="btn primary" type="button" id="cnew">@@t_new_game@@</button><button class="btn" type="button" id="cundo">@@t_undo@@</button></div>
+<p class="gnote">@@t_chess_note@@</p>
+<div class="grow"><a class="btn" href="https://lichess.org/" target="_blank" rel="noopener">@@t_lichess@@</a><a class="btn" href="https://www.chess.com/play/online" target="_blank" rel="noopener">Chess.com</a></div></div></div></div>
+<div class="gpanel" id="g-g2048" hidden><div class="chess"><div><div class="b2048" id="b2048" tabindex="0" aria-label="@@t_b2048_aria@@"></div></div>
+<div class="gside"><h3>@@t_tab_2048@@</h3><div class="gstat" id="s2048">@@t_s_score0@@</div><p class="gnote">@@t_g2048_note@@</p>
+<div class="dpad"><button class="btn" data-d="2" aria-label="Up">↑</button><div><button class="btn" data-d="0" aria-label="Left">←</button><button class="btn" data-d="3" aria-label="Down">↓</button><button class="btn" data-d="1" aria-label="Right">→</button></div></div>
+<div class="grow"><button class="btn primary" type="button" id="n2048">@@t_new_game@@</button></div></div></div></div>
+<div class="gpanel" id="g-memory" hidden><div class="chess"><div class="bmem" id="bmem"></div>
+<div class="gside"><h3>@@t_mem_h@@</h3><div class="gstat" id="smem">@@t_s_level1@@</div><p class="gnote">@@t_mem_note@@</p><div class="grow"><button class="btn primary" type="button" id="nmem">@@t_restart@@</button></div></div></div></div>
+<div class="gpanel" id="g-hanoi" hidden><div class="chess"><div class="bhan" id="bhan"></div>
+<div class="gside"><h3>@@t_han_h@@</h3><div class="gstat" id="shan">@@t_s_level1@@</div><p class="gnote">@@t_han_note@@</p><div class="grow"><button class="btn primary" type="button" id="nhan">@@t_restart@@</button></div></div></div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><span>@@footer@@</span><span class="fl"><a href="#top">@@t_back_top@@</a><a class="btn adm-link" href="@@root@@modify/admin/">@@t_admin_panel@@</a></span></div></footer>
+<div class="chat" id="chat">
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="@@t_chat_head@@">
+<div class="chat-head">@@t_chat_head@@<small>@@t_chat_sub@@</small></div>
+<div class="chat-body">
+<div class="bubble">@@t_chat_bubble@@</div>
+<div class="chips"><button type="button">@@t_chip1@@</button><button type="button">@@t_chip2@@</button><button type="button">@@t_chip3@@</button></div>
+<textarea id="chatMsg" placeholder="@@t_chat_ph@@" aria-label="@@t_chat_ph@@"></textarea>
+<button class="chat-send" id="chatSend" type="button">@@t_chat_send@@</button>
+</div></div>
+<button class="chat-fab" id="chatFab" type="button" aria-label="@@t_chat_fab@@" aria-expanded="false" aria-controls="chatPanel"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.4-4.4A8.5 8.5 0 1 1 8.2 19.4l-4.7 1.1z"/><path d="M9 8.5c0 3.3 3.2 6.5 6.5 6.5l1.2-1.4-2.2-1-1 .8c-.9-.4-1.7-1.2-2.1-2.1l.8-1-1-2.2L9 8.5z" fill="#fff" stroke="none"/></svg><span>@@t_chat_fab@@</span></button>
+</div>
+@@APP_END@@
+<script type="application/json" id="site-ui">@@UIJSON@@</script>
+<script type="application/json" id="site-data">@@DATA@@</script>
+<script src="@@root@@assets/js/app.min.js" defer></script>
+</body>
+</html>
